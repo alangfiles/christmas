@@ -1,0 +1,735 @@
+[
+  {
+    "id": "0JuapdXV2a8-1",
+    "title": "Greensleeves Navidad",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 191,
+    "audio": "media/0JuapdXV2a8-1.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "0JuapdXV2a8-2",
+    "title": "Oh Tannenbaum",
+    "singers": [
+      "Noah Firestone"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 103,
+    "audio": "media/0JuapdXV2a8-2.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "0JuapdXV2a8-3",
+    "title": "Baby, It's cold outside",
+    "singers": [
+      "Francine Files"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 149,
+    "audio": "media/0JuapdXV2a8-3.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "0JuapdXV2a8-4",
+    "title": "The Grinch",
+    "singers": [
+      "Gordon Lay"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 189,
+    "audio": "media/0JuapdXV2a8-4.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "0JuapdXV2a8-5",
+    "title": "12 Days of Christmas",
+    "singers": [
+      "Carl Colna"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 249,
+    "audio": "media/0JuapdXV2a8-5.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "0JuapdXV2a8-6",
+    "title": "Rocking Around the Christmas Tree",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 138,
+    "audio": "media/0JuapdXV2a8-6.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "0JuapdXV2a8-7",
+    "title": "Zap's Carol of the Bells",
+    "singers": [
+      "Zach Thompson"
+    ],
+    "year": 2013,
+    "album": "Christmas with Friends 2013",
+    "duration": 98.97115600000006,
+    "audio": "media/0JuapdXV2a8-7.mp3",
+    "cover": "media/0JuapdXV2a8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=0JuapdXV2a8"
+  },
+  {
+    "id": "Co2_NKg_usI-1",
+    "title": "Christmas Traditional (Gift Me, Old Fellow)",
+    "singers": [
+      "Andy Schreiber",
+      "Carl Colna"
+    ],
+    "year": 2014,
+    "album": "Alan Files 2014 Christmas with Family and Friends",
+    "duration": 137,
+    "audio": "media/Co2_NKg_usI-1.mp3",
+    "cover": "media/Co2_NKg_usI.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=Co2_NKg_usI"
+  },
+  {
+    "id": "Co2_NKg_usI-2",
+    "title": "Santa Baby / Santa Buddy",
+    "singers": [
+      "Alex Talks"
+    ],
+    "year": 2014,
+    "album": "Alan Files 2014 Christmas with Family and Friends",
+    "duration": 190,
+    "audio": "media/Co2_NKg_usI-2.mp3",
+    "cover": "media/Co2_NKg_usI.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=Co2_NKg_usI"
+  },
+  {
+    "id": "Co2_NKg_usI-3",
+    "title": "Mele Kalikimaka",
+    "singers": [
+      "Elizabeth Files"
+    ],
+    "year": 2014,
+    "album": "Alan Files 2014 Christmas with Family and Friends",
+    "duration": 75,
+    "audio": "media/Co2_NKg_usI-3.mp3",
+    "cover": "media/Co2_NKg_usI.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=Co2_NKg_usI"
+  },
+  {
+    "id": "Co2_NKg_usI-4",
+    "title": "I Want a Hippopotamus for Christmas",
+    "singers": [
+      "Linda Files"
+    ],
+    "year": 2014,
+    "album": "Alan Files 2014 Christmas with Family and Friends",
+    "duration": 138,
+    "audio": "media/Co2_NKg_usI-4.mp3",
+    "cover": "media/Co2_NKg_usI.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=Co2_NKg_usI"
+  },
+  {
+    "id": "Co2_NKg_usI-5",
+    "title": "Walking in a Winter Wonderland",
+    "singers": [
+      "Noah Firestone"
+    ],
+    "year": 2014,
+    "album": "Alan Files 2014 Christmas with Family and Friends",
+    "duration": 67,
+    "audio": "media/Co2_NKg_usI-5.mp3",
+    "cover": "media/Co2_NKg_usI.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=Co2_NKg_usI"
+  },
+  {
+    "id": "Co2_NKg_usI-6",
+    "title": "My Dear Acquaintance (A Happy New Year)",
+    "singers": [
+      "Justine Sanchez"
+    ],
+    "year": 2014,
+    "album": "Alan Files 2014 Christmas with Family and Friends",
+    "duration": 164.94739200000004,
+    "audio": "media/Co2_NKg_usI-6.mp3",
+    "cover": "media/Co2_NKg_usI.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=Co2_NKg_usI"
+  },
+  {
+    "id": "ZrlL12DqWaE-1",
+    "title": "Marshmallow world",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2019,
+    "album": "2019 Alan and Friends Christmas Album",
+    "duration": 132,
+    "audio": "media/ZrlL12DqWaE-1.mp3",
+    "cover": "media/ZrlL12DqWaE.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=ZrlL12DqWaE"
+  },
+  {
+    "id": "ZrlL12DqWaE-2",
+    "title": "Like it's Christmas",
+    "singers": [
+      "Francine Files"
+    ],
+    "year": 2019,
+    "album": "2019 Alan and Friends Christmas Album",
+    "duration": 164.263401,
+    "audio": "media/ZrlL12DqWaE-2.mp3",
+    "cover": "media/ZrlL12DqWaE.jpg",
+    "needsReview": true,
+    "source": "https://www.youtube.com/watch?v=ZrlL12DqWaE"
+  },
+  {
+    "id": "ojIqaM2rMhs-1",
+    "title": "I'll be home for Christmas + Somewhere in my Memories",
+    "singers": [
+      "Zach Thompson"
+    ],
+    "year": 2020,
+    "album": "Alan's Holiday with Friends 2020",
+    "duration": 154,
+    "audio": "media/ojIqaM2rMhs-1.mp3",
+    "cover": "media/ojIqaM2rMhs.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=ojIqaM2rMhs"
+  },
+  {
+    "id": "ojIqaM2rMhs-2",
+    "title": "Let It Snow",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2020,
+    "album": "Alan's Holiday with Friends 2020",
+    "duration": 64,
+    "audio": "media/ojIqaM2rMhs-2.mp3",
+    "cover": "media/ojIqaM2rMhs.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=ojIqaM2rMhs"
+  },
+  {
+    "id": "ojIqaM2rMhs-3",
+    "title": "Santa's Coming in a Whirlybird",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2020,
+    "album": "Alan's Holiday with Friends 2020",
+    "duration": 91,
+    "audio": "media/ojIqaM2rMhs-3.mp3",
+    "cover": "media/ojIqaM2rMhs.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=ojIqaM2rMhs"
+  },
+  {
+    "id": "ojIqaM2rMhs-4",
+    "title": "364 Days",
+    "singers": [
+      "David Holmes"
+    ],
+    "year": 2020,
+    "album": "Alan's Holiday with Friends 2020",
+    "duration": 285.24507900000003,
+    "audio": "media/ojIqaM2rMhs-4.mp3",
+    "cover": "media/ojIqaM2rMhs.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=ojIqaM2rMhs"
+  },
+  {
+    "id": "-GOXinXX40A-1",
+    "title": "Up on the house top",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2018,
+    "album": "Alan Files - Christmas with Friends 2018",
+    "duration": 120,
+    "audio": "media/-GOXinXX40A-1.mp3",
+    "cover": "media/-GOXinXX40A.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=-GOXinXX40A"
+  },
+  {
+    "id": "-GOXinXX40A-2",
+    "title": "We wish you a merry christmas",
+    "singers": [
+      "Alan Files",
+      "Ebby Files"
+    ],
+    "year": 2018,
+    "album": "Alan Files - Christmas with Friends 2018",
+    "duration": 83,
+    "audio": "media/-GOXinXX40A-2.mp3",
+    "cover": "media/-GOXinXX40A.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=-GOXinXX40A"
+  },
+  {
+    "id": "-GOXinXX40A-3",
+    "title": "Douce Nuit",
+    "singers": [
+      "Justine Sanchez"
+    ],
+    "year": 2018,
+    "album": "Alan Files - Christmas with Friends 2018",
+    "duration": 237,
+    "audio": "media/-GOXinXX40A-3.mp3",
+    "cover": "media/-GOXinXX40A.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=-GOXinXX40A"
+  },
+  {
+    "id": "-GOXinXX40A-4",
+    "title": "Walking in a Winter Wonderland",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2018,
+    "album": "Alan Files - Christmas with Friends 2018",
+    "duration": 119,
+    "audio": "media/-GOXinXX40A-4.mp3",
+    "cover": "media/-GOXinXX40A.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=-GOXinXX40A"
+  },
+  {
+    "id": "-GOXinXX40A-5",
+    "title": "Last Christmas (One for The Fisherman)",
+    "singers": [
+      "Davis St James",
+      "Andrew Bean"
+    ],
+    "year": 2018,
+    "album": "Alan Files - Christmas with Friends 2018",
+    "duration": 386.886531,
+    "audio": "media/-GOXinXX40A-5.mp3",
+    "cover": "media/-GOXinXX40A.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=-GOXinXX40A"
+  },
+  {
+    "id": "IcoUbiOtTfw-1",
+    "title": "O du Fröliche",
+    "singers": [
+      "Noah Firestone"
+    ],
+    "year": 2017,
+    "album": "Alan Files - Christmas with Friends 2017",
+    "duration": 107,
+    "audio": "media/IcoUbiOtTfw-1.mp3",
+    "cover": "media/IcoUbiOtTfw.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=IcoUbiOtTfw"
+  },
+  {
+    "id": "IcoUbiOtTfw-2",
+    "title": "Jolly Old St. Nicholas",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2017,
+    "album": "Alan Files - Christmas with Friends 2017",
+    "duration": 210,
+    "audio": "media/IcoUbiOtTfw-2.mp3",
+    "cover": "media/IcoUbiOtTfw.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=IcoUbiOtTfw"
+  },
+  {
+    "id": "IcoUbiOtTfw-3",
+    "title": "Did I make you cry on Christmas Day (well, you deserved it)",
+    "singers": [
+      "Andrew Bean"
+    ],
+    "year": 2017,
+    "album": "Alan Files - Christmas with Friends 2017",
+    "duration": 194,
+    "audio": "media/IcoUbiOtTfw-3.mp3",
+    "cover": "media/IcoUbiOtTfw.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=IcoUbiOtTfw"
+  },
+  {
+    "id": "IcoUbiOtTfw-4",
+    "title": "White Christmas",
+    "singers": [
+      "Justine Sanchez"
+    ],
+    "year": 2017,
+    "album": "Alan Files - Christmas with Friends 2017",
+    "duration": 139,
+    "audio": "media/IcoUbiOtTfw-4.mp3",
+    "cover": "media/IcoUbiOtTfw.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=IcoUbiOtTfw"
+  },
+  {
+    "id": "IcoUbiOtTfw-5",
+    "title": "Hating you for Christmas",
+    "singers": [
+      "Davis St James"
+    ],
+    "year": 2017,
+    "album": "Alan Files - Christmas with Friends 2017",
+    "duration": 92,
+    "audio": "media/IcoUbiOtTfw-5.mp3",
+    "cover": "media/IcoUbiOtTfw.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=IcoUbiOtTfw"
+  },
+  {
+    "id": "IcoUbiOtTfw-6",
+    "title": "Here Comes Santa Claus",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2017,
+    "album": "Alan Files - Christmas with Friends 2017",
+    "duration": 152.013152,
+    "audio": "media/IcoUbiOtTfw-6.mp3",
+    "cover": "media/IcoUbiOtTfw.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=IcoUbiOtTfw"
+  },
+  {
+    "id": "6n0qVMQ-BF8-1",
+    "title": "Do They Know It's Christmastime",
+    "singers": [
+      "Francine Files"
+    ],
+    "year": 2016,
+    "album": "Francine Files - Do They Know It's Christmastime",
+    "duration": 139.273288,
+    "audio": "media/6n0qVMQ-BF8-1.mp3",
+    "cover": "media/6n0qVMQ-BF8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=6n0qVMQ-BF8"
+  },
+  {
+    "id": "AP_aFjPJzJ8-1",
+    "title": "Silver Bells",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2016,
+    "album": "Andy Schreiber - Silver Bells",
+    "duration": 145.983855,
+    "audio": "media/AP_aFjPJzJ8-1.mp3",
+    "cover": "media/AP_aFjPJzJ8.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=AP_aFjPJzJ8"
+  },
+  {
+    "id": "kCQ5Fyey6-o-1",
+    "title": "Away In a Manger",
+    "singers": [
+      "Noah Firestone"
+    ],
+    "year": 2016,
+    "album": "Noah Firestone - Away In a Manger",
+    "duration": 99.474286,
+    "audio": "media/kCQ5Fyey6-o-1.mp3",
+    "cover": "media/kCQ5Fyey6-o.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=kCQ5Fyey6-o"
+  },
+  {
+    "id": "3EBYphl71y0-1",
+    "title": "Blue Christmas",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2015,
+    "album": "Andy Schreiber  - Blue Christmas",
+    "duration": 126.037914,
+    "audio": "media/3EBYphl71y0-1.mp3",
+    "cover": "media/3EBYphl71y0.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=3EBYphl71y0"
+  },
+  {
+    "id": "KgB1oBKWqmU-1",
+    "title": "We Three Kings",
+    "singers": [
+      "Ryan Files",
+      "Preston Files",
+      "Alan Files"
+    ],
+    "year": 2015,
+    "album": "Ryan, Preston, and Alan Files -  We Three Kings",
+    "duration": 173.244082,
+    "audio": "media/KgB1oBKWqmU-1.mp3",
+    "cover": "media/KgB1oBKWqmU.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=KgB1oBKWqmU"
+  },
+  {
+    "id": "sQ4s9lFyd3Q-1",
+    "title": "We Wish You a Merry Christmas",
+    "singers": [
+      "Noah Firestone"
+    ],
+    "year": 2015,
+    "album": "Noah Firestone -  We Wish You a Merry Christmas",
+    "duration": 92.2761,
+    "audio": "media/sQ4s9lFyd3Q-1.mp3",
+    "cover": "media/sQ4s9lFyd3Q.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=sQ4s9lFyd3Q"
+  },
+  {
+    "id": "ubJM2CuJxjU-1",
+    "title": "Merry Little Christmas",
+    "singers": [
+      "Justine Sanchez"
+    ],
+    "year": 2015,
+    "album": "Justine Sanchez  - Merry Little Christmas",
+    "duration": 128.24381,
+    "audio": "media/ubJM2CuJxjU-1.mp3",
+    "cover": "media/ubJM2CuJxjU.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=ubJM2CuJxjU"
+  },
+  {
+    "id": "_WdyeDXwsTI-1",
+    "title": "Snowflake",
+    "singers": [
+      "Ebby Files"
+    ],
+    "year": 2021,
+    "album": "2021 Christmas with friends",
+    "duration": 34,
+    "audio": "media/_WdyeDXwsTI-1.mp3",
+    "cover": "media/_WdyeDXwsTI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=_WdyeDXwsTI"
+  },
+  {
+    "id": "_WdyeDXwsTI-2",
+    "title": "Happy New Year",
+    "singers": [
+      "Andrew Bean"
+    ],
+    "year": 2021,
+    "album": "2021 Christmas with friends",
+    "duration": 190,
+    "audio": "media/_WdyeDXwsTI-2.mp3",
+    "cover": "media/_WdyeDXwsTI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=_WdyeDXwsTI"
+  },
+  {
+    "id": "_WdyeDXwsTI-3",
+    "title": "Christmas Card from a Hooker in Minneapolis",
+    "singers": [
+      "Davis St James"
+    ],
+    "year": 2021,
+    "album": "2021 Christmas with friends",
+    "duration": 250,
+    "audio": "media/_WdyeDXwsTI-3.mp3",
+    "cover": "media/_WdyeDXwsTI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=_WdyeDXwsTI"
+  },
+  {
+    "id": "_WdyeDXwsTI-4",
+    "title": "Merry Little Christmas",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2021,
+    "album": "2021 Christmas with friends",
+    "duration": 264,
+    "audio": "media/_WdyeDXwsTI-4.mp3",
+    "cover": "media/_WdyeDXwsTI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=_WdyeDXwsTI"
+  },
+  {
+    "id": "_WdyeDXwsTI-5",
+    "title": "Sussex Carol",
+    "singers": [
+      "Andy Schreiber"
+    ],
+    "year": 2021,
+    "album": "2021 Christmas with friends",
+    "duration": 144.753016,
+    "audio": "media/_WdyeDXwsTI-5.mp3",
+    "cover": "media/_WdyeDXwsTI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=_WdyeDXwsTI"
+  },
+  {
+    "id": "xklpBaW0Gk4-1",
+    "title": "Christmas in L.A.",
+    "singers": [
+      "Henry Ruppe"
+    ],
+    "year": 2025,
+    "album": "Alan's Christmas with Friends 2025",
+    "duration": 186,
+    "audio": "media/xklpBaW0Gk4-1.mp3",
+    "cover": "media/xklpBaW0Gk4.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=xklpBaW0Gk4"
+  },
+  {
+    "id": "xklpBaW0Gk4-2",
+    "title": "Xmas Curtain",
+    "singers": [
+      "Davis St James"
+    ],
+    "year": 2025,
+    "album": "Alan's Christmas with Friends 2025",
+    "duration": 187.19111099999998,
+    "audio": "media/xklpBaW0Gk4-2.mp3",
+    "cover": "media/xklpBaW0Gk4.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=xklpBaW0Gk4"
+  },
+  {
+    "id": "o_D1V2CbCCo-1",
+    "title": "It's Not Christmas Til Somebody Cries",
+    "singers": [
+      "Alan Files"
+    ],
+    "year": 2023,
+    "album": "Christmas Album 2023",
+    "duration": 140,
+    "audio": "media/o_D1V2CbCCo-1.mp3",
+    "cover": "media/o_D1V2CbCCo.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=o_D1V2CbCCo"
+  },
+  {
+    "id": "o_D1V2CbCCo-2",
+    "title": "Santa Tell Me",
+    "singers": [
+      "Ebby Files"
+    ],
+    "year": 2023,
+    "album": "Christmas Album 2023",
+    "duration": 179.39047599999998,
+    "audio": "media/o_D1V2CbCCo-2.mp3",
+    "cover": "media/o_D1V2CbCCo.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=o_D1V2CbCCo"
+  },
+  {
+    "id": "hN7ycOspCcI-1",
+    "title": "Darling Christmas is Coming",
+    "singers": [
+      "Michael Durand"
+    ],
+    "year": 2022,
+    "album": "Christmas Album 2022",
+    "duration": 180,
+    "audio": "media/hN7ycOspCcI-1.mp3",
+    "cover": "media/hN7ycOspCcI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=hN7ycOspCcI"
+  },
+  {
+    "id": "hN7ycOspCcI-2",
+    "title": "What Christmas Means to Me",
+    "singers": [
+      "Alan Files"
+    ],
+    "year": 2022,
+    "album": "Christmas Album 2022",
+    "duration": 145,
+    "audio": "media/hN7ycOspCcI-2.mp3",
+    "cover": "media/hN7ycOspCcI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=hN7ycOspCcI"
+  },
+  {
+    "id": "hN7ycOspCcI-3",
+    "title": "The Three Wise Men",
+    "singers": [
+      "Ebby Files"
+    ],
+    "year": 2022,
+    "album": "Christmas Album 2022",
+    "duration": 236.11020399999995,
+    "audio": "media/hN7ycOspCcI-3.mp3",
+    "cover": "media/hN7ycOspCcI.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=hN7ycOspCcI"
+  },
+  {
+    "id": "UB79Jaans5w-1",
+    "title": "Angels We Have Heard on High",
+    "singers": [
+      "Alan Files"
+    ],
+    "year": 2024,
+    "album": "Christmas with Alan 2024",
+    "duration": 180,
+    "audio": "media/UB79Jaans5w-1.mp3",
+    "cover": "media/UB79Jaans5w.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=UB79Jaans5w"
+  },
+  {
+    "id": "UB79Jaans5w-2",
+    "title": "Hark the Herald Angels Sing",
+    "singers": [
+      "Alan Files"
+    ],
+    "year": 2024,
+    "album": "Christmas with Alan 2024",
+    "duration": 150,
+    "audio": "media/UB79Jaans5w-2.mp3",
+    "cover": "media/UB79Jaans5w.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=UB79Jaans5w"
+  },
+  {
+    "id": "UB79Jaans5w-3",
+    "title": "Nunc Dimittis",
+    "singers": [
+      "Alan Files"
+    ],
+    "year": 2024,
+    "album": "Christmas with Alan 2024",
+    "duration": 91,
+    "audio": "media/UB79Jaans5w-3.mp3",
+    "cover": "media/UB79Jaans5w.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=UB79Jaans5w"
+  }
+]

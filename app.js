@@ -4,6 +4,8 @@ let catalog = [];
 let queue = [];
 let current = null;
 let history = [];
+let randomPlay = false;
+let randomRemaining = [];
 
 function storageGet(key, fallback) {
   try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
@@ -49,14 +51,17 @@ function singerText(track) {
   return track.singers.length ? track.singers.join(', ') : 'Singer not yet credited';
 }
 function trackById(id) { return catalog.find((track) => track.id === id); }
-function renderTracks() {
+function filteredTracks() {
   const query = $('#search').value.toLowerCase().trim();
   const year = $('#year').value;
   const singer = $('#singer').value;
-  const tracks = catalog.filter((track) =>
+  return catalog.filter((track) =>
     (!year || String(track.year) === year) &&
     (!singer || track.singers.includes(singer)) &&
     [track.title, track.album, String(track.year), ...track.singers].join(' ').toLowerCase().includes(query));
+}
+function renderTracks() {
+  const tracks = filteredTracks();
   $('#track-count').textContent = `${tracks.length} ${tracks.length === 1 ? 'track' : 'tracks'} in view`;
   const list = $('#tracks');
   list.replaceChildren();
@@ -100,6 +105,7 @@ function selectTrack(id) {
   const track = trackById(id);
   if (!track) return false;
   current = id;
+  randomRemaining = randomRemaining.filter((remainingId) => remainingId !== id);
   audio.src = track.audio;
   $('#now-cover').src = track.cover;
   $('#now-cover').hidden = false;
@@ -116,9 +122,23 @@ async function playTrack(id, remember = true) {
   catch { showMessage('Playback could not start. Please try pressing play again.'); }
 }
 function next() {
-  if (!queue.length) return;
-  const id = queue.shift();
-  renderQueue();
+  let id;
+  if (queue.length) {
+    id = queue.shift();
+    renderQueue();
+  } else if (randomPlay) {
+    if (!randomRemaining.length) {
+      randomRemaining = filteredTracks().map((track) => track.id);
+    }
+    if (!randomRemaining.length) {
+      showMessage('No tracks match the current filters for random play.');
+      return;
+    }
+    const choices = randomRemaining.length > 1 ? randomRemaining.filter((trackId) => trackId !== current) : randomRemaining;
+    id = choices[Math.floor(Math.random() * choices.length)];
+  } else {
+    return;
+  }
   playTrack(id);
 }
 function updatePlayback() {
@@ -148,10 +168,22 @@ async function init() {
   const savedCurrent = storageGet('christmas-current', null);
   if (savedCurrent) selectTrack(savedCurrent);
 }
-$('#search').addEventListener('input', renderTracks);
-$('#year').addEventListener('change', renderTracks);
-$('#singer').addEventListener('change', renderTracks);
+function filtersChanged() {
+  randomRemaining = [];
+  if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');
+  renderTracks();
+}
+$('#search').addEventListener('input', filtersChanged);
+$('#year').addEventListener('change', filtersChanged);
+$('#singer').addEventListener('change', filtersChanged);
 $('#clear-queue').addEventListener('click', () => { queue = []; save(); renderQueue(); });
+$('#random').addEventListener('click', () => {
+  randomPlay = !randomPlay;
+  randomRemaining = [];
+  $('#random').setAttribute('aria-pressed', String(randomPlay));
+  if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');
+  if (randomPlay && audio.paused) next();
+});
 $('#play').addEventListener('click', async () => {
   if (!current) { next(); return; }
   if (!audio.paused) { audio.pause(); return; }

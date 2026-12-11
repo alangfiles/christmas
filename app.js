@@ -5,6 +5,7 @@ let queue = [];
 let current = null;
 let history = [];
 let randomPlay = false;
+let randomAll = false;
 let randomRemaining = [];
 
 function storageGet(key, fallback) {
@@ -101,6 +102,24 @@ function renderQueue() {
     list.append(item);
   });
 }
+function startHeroSlideshow() {
+  const albums = [...new Map(catalog.map(({ cover, album, year }) =>
+    [cover, { cover, album, year }])).values()];
+  if (!albums.length) return;
+
+  const image = $('#hero-image');
+  const caption = $('#hero-caption');
+  let index = 0;
+  const showNextAlbum = () => {
+    const album = albums[index];
+    image.src = album.cover;
+    image.alt = `${album.album} album cover`;
+    caption.textContent = `${album.album} · ${album.year}`;
+    index = (index + 1) % albums.length;
+  };
+  showNextAlbum();
+  if (albums.length > 1) window.setInterval(showNextAlbum, 5000);
+}
 function selectTrack(id) {
   const track = trackById(id);
   if (!track) return false;
@@ -128,7 +147,8 @@ function next() {
     renderQueue();
   } else if (randomPlay) {
     if (!randomRemaining.length) {
-      randomRemaining = filteredTracks().map((track) => track.id);
+      const tracks = randomAll ? catalog : filteredTracks();
+      randomRemaining = tracks.map((track) => track.id);
     }
     if (!randomRemaining.length) {
       showMessage('No tracks match the current filters for random play.');
@@ -160,6 +180,7 @@ async function init() {
     showMessage(`Could not load the music catalog: ${error.message}. Build the library and serve the site as described in the README.`);
     return;
   }
+  startHeroSlideshow();
   const savedQueue = storageGet('christmas-queue', []);
   queue = Array.isArray(savedQueue) ? savedQueue.filter((id) => trackById(id)) : [];
   for (const year of [...new Set(catalog.map((t) => t.year))].sort((a, b) => b - a)) $('#year').add(new Option(year, year));
@@ -177,8 +198,17 @@ $('#search').addEventListener('input', filtersChanged);
 $('#year').addEventListener('change', filtersChanged);
 $('#singer').addEventListener('change', filtersChanged);
 $('#clear-queue').addEventListener('click', () => { queue = []; save(); renderQueue(); });
+$('#shuffle-all').addEventListener('click', () => {
+  randomPlay = true;
+  randomAll = true;
+  randomRemaining = [];
+  $('#random').setAttribute('aria-pressed', 'true');
+  if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');
+  if (audio.paused) next();
+});
 $('#random').addEventListener('click', () => {
   randomPlay = !randomPlay;
+  randomAll = false;
   randomRemaining = [];
   $('#random').setAttribute('aria-pressed', String(randomPlay));
   if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');

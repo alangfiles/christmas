@@ -9,3 +9,14 @@ footer{text-align:center;border-top:1px solid var(--line);padding:27px;color:#97
 @media(max-width:850px){.hero{grid-template-columns:1fr 230px;padding:55px 6%}.hero-art{height:220px}.art-inner span{font-size:90px}.layout{grid-template-columns:1fr}.queue-panel{min-height:0}.volume{display:none}.player{grid-template-columns:45px minmax(90px,1fr) minmax(150px,1.3fr)}.player img{width:45px;height:45px}}
 @media(max-width:560px){body{padding-bottom:105px}.masthead-note,.hero-art{display:none}.hero{display:block;min-height:0;padding:55px 6%}.hero h1{font-size:54px}.library{padding:45px 5%}.section-heading h2{font-size:34px}.filters{flex-wrap:wrap}.search{flex-basis:100%}.filters label:not(.search){flex:1}.filters select{max-width:none;width:100%}.track-time{display:none}.track{gap:9px}.track .add{font-size:10px;padding:7px}.player{height:94px;padding:10px;grid-template-columns:36px minmax(75px,1fr) minmax(135px,1.3fr);gap:8px}.player img{width:36px;height:36px}.now strong{font-size:11px}.control-buttons{gap:8px}footer{font-size:8px}}
 .control-buttons #random[aria-pressed="true"]{color:var(--red);background:#f2e8dd;border-radius:4px}
+.hero-art{position:relative;overflow:hidden}
+.hero-art img{display:block;width:100%;height:100%;object-fit:cover}
+.hero-caption{position:absolute;right:13px;bottom:13px;left:13px;margin:0;padding:30px 12px 12px;background:linear-gradient(transparent,#10251fbb);color:#fff;font-size:11px;font-weight:600;letter-spacing:.04em}
+.control-buttons #random{display:flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:0 13px;border:1px solid #d6dfd3;border-radius:20px;background:#f0f3eb;color:var(--green);font-size:12px;font-weight:700;letter-spacing:.05em}
+.control-buttons #random:hover{border-color:var(--green);background:#e5ebe1}
+.control-buttons #random[aria-pressed="true"]{border-color:var(--green);background:var(--green);color:#fff}
+.control-buttons #random span:first-child{font-size:17px}
+@media(max-width:560px){.hero-art{display:block;width:min(80%,280px);height:220px;margin:38px auto 10px}.random-label{display:none}.control-buttons #random{flex:0 0 34px;width:34px;height:34px;min-height:34px;padding:0;border-radius:50%}}
+.shuffle-all{display:flex;align-items:center;gap:9px;margin:0 0 16px;padding:13px 18px;border:0;border-radius:4px;background:#ead1ba;color:var(--deep);font-size:12px;font-weight:700;letter-spacing:.04em;box-shadow:0 4px 12px #0e2b2333}
+.shuffle-all:hover{background:#f2dfcd;transform:translateY(-1px)}
+.shuffle-all span{font-size:18px}

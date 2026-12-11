@@ -19,9 +19,10 @@
         <p class="eyebrow">A COLLECTION OF CHRISTMAS MEMORIES</p>
         <h1>Christmas<br><em>with friends.</em></h1>
         <p class="intro">A little music, a lot of memories. Explore the songs we've made together over the years.</p>
+        <button id="shuffle-all" class="shuffle-all" type="button"><span aria-hidden="true">⤨</span> Shuffle All</button>
         <a class="hero-link" href="#library">EXPLORE THE COLLECTION <span>↓</span></a>
       </div>
-      <div class="hero-art" aria-hidden="true"><div class="art-inner"><span>✳</span><p>MADE WITH LOVE<br>FOR THE HOLIDAYS</p></div></div>
+      <div class="hero-art"><img id="hero-image" alt=""><p id="hero-caption" class="hero-caption"></p></div>
     </section>
     <section id="library" class="library">
       <div class="section-heading">
@@ -52,7 +53,7 @@
     <img id="now-cover" alt="" hidden>
     <div class="now"><strong id="now-title">Nothing playing yet</strong><span id="now-singer">Pick a song from the collection</span></div>
     <div class="controls">
-      <div class="control-buttons"><button id="random" aria-label="Random play" aria-pressed="false" title="Random play">⤨</button><button id="previous" aria-label="Previous track">⏮</button><button id="play" class="play-button" aria-label="Play">▶</button><button id="next" aria-label="Next track">⏭</button></div>
+      <div class="control-buttons"><button id="random" aria-label="Random play" aria-pressed="false" title="Random play"><span aria-hidden="true">⤨</span><span class="random-label">SHUFFLE</span></button><button id="previous" aria-label="Previous track">⏮</button><button id="play" class="play-button" aria-label="Play">▶</button><button id="next" aria-label="Next track">⏭</button></div>
       <div class="progress"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek" disabled><span id="duration">0:00</span></div>
     </div>
     <label class="volume"><span>VOL</span><input id="volume" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volume"></label>

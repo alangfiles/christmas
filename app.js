@@ -138,7 +138,11 @@ async function playTrack(id, remember = true) {
   if (remember && current) history.push(current);
   if (!selectTrack(id)) return;
   try { await audio.play(); }
-  catch { showMessage('Playback could not start. Please try pressing play again.'); }
+  catch (error) {
+    showMessage(error.name === 'NotAllowedError'
+      ? 'Your browser blocked autoplay. Press play to start the playlist.'
+      : 'Playback could not start. Please try pressing play again.');
+  }
 }
 function next() {
   let id;
@@ -186,6 +190,19 @@ async function init() {
   for (const year of [...new Set(catalog.map((t) => t.year))].sort((a, b) => b - a)) $('#year').add(new Option(year, year));
   for (const singer of [...new Set(catalog.flatMap((t) => t.singers))].sort((a, b) => a.localeCompare(b))) $('#singer').add(new Option(singer, singer));
   renderTracks(); renderQueue();
+  const playlist = new URLSearchParams(window.location.search);
+  if (playlist.has('playlist')) {
+    const year = playlist.get('playlist');
+    const tracks = catalog.filter((track) => String(track.year) === year);
+    if (tracks.length) {
+      $('#year').value = year;
+      queue = tracks.slice(1).map((track) => track.id);
+      renderTracks(); renderQueue();
+      await playTrack(tracks[0].id, false);
+      return;
+    }
+    showMessage('No playlist found for that year.');
+  }
   const savedCurrent = storageGet('christmas-current', null);
   if (savedCurrent) selectTrack(savedCurrent);
 }
@@ -230,6 +247,9 @@ $('#seek').addEventListener('input', (event) => {
 });
 $('#volume').addEventListener('input', (event) => { audio.volume = Number(event.target.value); });
 for (const event of ['timeupdate', 'durationchange', 'play', 'pause']) audio.addEventListener(event, updatePlayback);
+audio.addEventListener('play', () => {
+  if ($('#message').textContent === 'Your browser blocked autoplay. Press play to start the playlist.') showMessage('');
+});
 audio.addEventListener('ended', next);
 audio.addEventListener('error', () => showMessage('This audio file could not be loaded. Check that the library was built correctly.'));
 init();

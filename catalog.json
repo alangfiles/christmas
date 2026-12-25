@@ -731,5 +731,33 @@
     "cover": "media/UB79Jaans5w.jpg",
     "needsReview": false,
     "source": "https://www.youtube.com/watch?v=UB79Jaans5w"
+  },
+  {
+    "id": "RyUbcXCIxL4-1",
+    "title": "Little town of Bethlehem",
+    "singers": [
+      "Simi Files"
+    ],
+    "year": 2026,
+    "album": "Christmas Music 2026",
+    "duration": 83,
+    "audio": "media/RyUbcXCIxL4-1.mp3",
+    "cover": "media/RyUbcXCIxL4.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=RyUbcXCIxL4"
+  },
+  {
+    "id": "RyUbcXCIxL4-2",
+    "title": "Hard Candy Christmas",
+    "singers": [
+      "Ebby Files"
+    ],
+    "year": 2026,
+    "album": "Christmas Music 2026",
+    "duration": 198.42585,
+    "audio": "media/RyUbcXCIxL4-2.mp3",
+    "cover": "media/RyUbcXCIxL4.jpg",
+    "needsReview": false,
+    "source": "https://www.youtube.com/watch?v=RyUbcXCIxL4"
   }
 ]

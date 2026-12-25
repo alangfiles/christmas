@@ -1,11 +1,29 @@
 const $ = (selector) => document.querySelector(selector);
 const audio = $('#audio');
+const mostPlayedIds = new Set([
+  '0JuapdXV2a8-7',
+  'Co2_NKg_usI-1',
+  'Co2_NKg_usI-6',
+  'IcoUbiOtTfw-2',
+  'IcoUbiOtTfw-3',
+  'IcoUbiOtTfw-6',
+  '-GOXinXX40A-4',
+  'ZrlL12DqWaE-1',
+  'ojIqaM2rMhs-1',
+  'ojIqaM2rMhs-2',
+  'ojIqaM2rMhs-3',
+  'ojIqaM2rMhs-4',
+  '_WdyeDXwsTI-1',
+  '_WdyeDXwsTI-4',
+  'hN7ycOspCcI-2',
+  'xklpBaW0Gk4-1',
+]);
 let catalog = [];
 let queue = [];
 let current = null;
 let history = [];
 let randomPlay = false;
-let randomAll = false;
+let randomScope = 'filtered';
 let randomRemaining = [];
 
 function storageGet(key, fallback) {
@@ -151,7 +169,9 @@ function next() {
     renderQueue();
   } else if (randomPlay) {
     if (!randomRemaining.length) {
-      const tracks = randomAll ? catalog : filteredTracks();
+      const tracks = randomScope === 'all' ? catalog
+        : randomScope === 'most-played' ? catalog.filter((track) => mostPlayedIds.has(track.id))
+        : filteredTracks();
       randomRemaining = tracks.map((track) => track.id);
     }
     if (!randomRemaining.length) {
@@ -207,7 +227,7 @@ async function init() {
   if (savedCurrent) selectTrack(savedCurrent);
 }
 function filtersChanged() {
-  randomRemaining = [];
+  if (randomScope === 'filtered') randomRemaining = [];
   if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');
   renderTracks();
 }
@@ -217,15 +237,29 @@ $('#singer').addEventListener('change', filtersChanged);
 $('#clear-queue').addEventListener('click', () => { queue = []; save(); renderQueue(); });
 $('#shuffle-all').addEventListener('click', () => {
   randomPlay = true;
-  randomAll = true;
+  randomScope = 'all';
   randomRemaining = [];
   $('#random').setAttribute('aria-pressed', 'true');
   if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');
   if (audio.paused) next();
 });
+$('#most-played').addEventListener('click', () => {
+  if (!catalog.some((track) => mostPlayedIds.has(track.id))) {
+    showMessage('No Most Played songs are available in the catalog.');
+    return;
+  }
+  queue = [];
+  renderQueue();
+  randomPlay = true;
+  randomScope = 'most-played';
+  randomRemaining = [];
+  $('#random').setAttribute('aria-pressed', 'true');
+  showMessage('');
+  next();
+});
 $('#random').addEventListener('click', () => {
   randomPlay = !randomPlay;
-  randomAll = false;
+  randomScope = 'filtered';
   randomRemaining = [];
   $('#random').setAttribute('aria-pressed', String(randomPlay));
   if ($('#message').textContent === 'No tracks match the current filters for random play.') showMessage('');

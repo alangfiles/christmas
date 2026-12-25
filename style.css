@@ -20,3 +20,4 @@ footer{text-align:center;border-top:1px solid var(--line);padding:27px;color:#97
 .shuffle-all{display:flex;align-items:center;gap:9px;margin:0 0 16px;padding:13px 18px;border:0;border-radius:4px;background:#ead1ba;color:var(--deep);font-size:12px;font-weight:700;letter-spacing:.04em;box-shadow:0 4px 12px #0e2b2333}
 .shuffle-all:hover{background:#f2dfcd;transform:translateY(-1px)}
 .shuffle-all span{font-size:18px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:10px}
